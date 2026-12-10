@@ -14,6 +14,13 @@ const resolveCollection = (url = '') => {
   if (clean.includes('notification')) return 'notifications';
   if (clean.includes('camp')) return 'camps';
   if (clean.includes('user')) return 'users';
+  if (clean.includes('lead')) return 'students';
+  if (clean.includes('task')) return 'notifications';
+  if (clean.includes('feedback')) return 'reports';
+  if (clean.includes('doc')) return 'reports';
+  if (clean.includes('finance') || clean.includes('expense') || clean.includes('spend')) return 'camps';
+  if (clean.includes('marketing')) return 'reports';
+  if (clean.includes('log') || clean.includes('bounced')) return 'notifications';
   return null;
 };
 
