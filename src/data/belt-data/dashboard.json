@@ -1,0 +1,11 @@
+{
+  "totalStudents": 1450,
+  "activeCampuses": 12,
+  "totalTeachers": 48,
+  "weeklyReportsSubmitted": 112,
+  "recentActivities": [
+    { "id": 1, "action": "New Belt Program Started", "location": "Frisco Campus", "time": "2 hours ago" },
+    { "id": 2, "action": "Weekly Report Published", "location": "Plano Campus (Green Belt)", "time": "5 hours ago" },
+    { "id": 3, "action": "Teacher Assigned", "location": "Dallas Campus", "time": "1 day ago" }
+  ]
+}

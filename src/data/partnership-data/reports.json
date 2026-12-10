@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "campName": "Mock Partnership Class",
+    "studentName": "John Doe",
+    "attendance": "Present",
+    "progress": "Excellent",
+    "feedback": "Great job in class today!"
+  }
+]

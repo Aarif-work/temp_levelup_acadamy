@@ -1,0 +1,18 @@
+[
+  { "id": "s1", "name": "Emily Carter", "beltId": "b1", "campusId": "c1", "status": "active", "joinDate": "2026-01-15", "attendance": 98, "lastReport": "2026-06-20", "guardianEmail": "parent@example.com" },
+  { "id": "s16", "name": "Noah Williams", "beltId": "b2858833-ccd2-4fd3-acb7-36da688f3dba", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "classId": "c1", "status": "active", "joinDate": "2026-06-01", "attendance": 100, "lastReport": "2026-06-25", "guardianEmail": "noah.w@example.com" },
+  { "id": "s17", "name": "Emma Brown", "beltId": "b2858833-ccd2-4fd3-acb7-36da688f3dba", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "classId": "c1", "status": "active", "joinDate": "2026-06-02", "attendance": 90, "lastReport": "2026-06-25", "guardianEmail": "emma.b@example.com" },
+  { "id": "s18", "name": "Liam Jones", "beltId": "b2858833-ccd2-4fd3-acb7-36da688f3dba", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "classId": "c1", "status": "active", "joinDate": "2026-06-03", "attendance": 85, "lastReport": "2026-06-25", "guardianEmail": "liam.j@example.com" },
+  { "id": "s19", "name": "Ava Garcia", "beltId": "b2858833-ccd2-4fd3-acb7-36da688f3dba", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "classId": "c2", "status": "active", "joinDate": "2026-06-04", "attendance": 95, "lastReport": "2026-06-25", "guardianEmail": "ava.g@example.com" },
+  { "id": "s2", "name": "James Smith", "beltId": "b1", "campusId": "c1", "status": "active", "joinDate": "2026-02-10", "attendance": 95, "lastReport": "2026-06-20", "guardianEmail": "jsmith@example.com" },
+  { "id": "s6", "name": "Sophia Wilson", "beltId": "b2", "campusId": "c2", "status": "active", "joinDate": "2026-01-10", "attendance": 90, "lastReport": "2026-06-18", "guardianEmail": "swilson@example.com" },
+  { "id": "s7", "name": "William Taylor", "beltId": "b2", "campusId": "c2", "status": "inactive", "joinDate": "2025-11-20", "attendance": 65, "lastReport": "2026-05-30", "guardianEmail": "wtaylor@example.com" },
+  { "id": "s8", "name": "Isabella Anderson", "beltId": "b2", "campusId": "c2", "status": "active", "joinDate": "2026-02-28", "attendance": 99, "lastReport": "2026-06-22", "guardianEmail": "ianderson@example.com" },
+  { "id": "s9", "name": "Ethan Thomas", "beltId": "b3", "campusId": "c3", "status": "active", "joinDate": "2025-10-15", "attendance": 88, "lastReport": "2026-06-19", "guardianEmail": "ethomas@example.com" },
+  { "id": "s10", "name": "Mia Martinez", "beltId": "b3", "campusId": "c3", "status": "active", "joinDate": "2025-12-05", "attendance": 97, "lastReport": "2026-06-21", "guardianEmail": "mmartinez@example.com" },
+  { "id": "s11", "name": "Alexander Garcia", "beltId": "b4", "campusId": "c1", "status": "active", "joinDate": "2026-01-25", "attendance": 94, "lastReport": "2026-06-18", "guardianEmail": "agarcia@example.com" },
+  { "id": "s12", "name": "Charlotte Robinson", "beltId": "b4", "campusId": "c1", "status": "absent", "joinDate": "2026-02-14", "attendance": 89, "lastReport": "2026-06-14", "guardianEmail": "crobinson@example.com" },
+  { "id": "s13", "name": "Benjamin Clark", "beltId": "b5", "campusId": "c5", "status": "active", "joinDate": "2026-03-10", "attendance": 96, "lastReport": "2026-06-23", "guardianEmail": "bclark@example.com" },
+  { "id": "s14", "name": "Amelia Rodriguez", "beltId": "b5", "campusId": "c5", "status": "active", "joinDate": "2026-04-01", "attendance": 91, "lastReport": "2026-06-23", "guardianEmail": "arodriguez@example.com" },
+  { "id": "s15", "name": "Lucas Lewis", "beltId": "b6", "campusId": "c6", "status": "inactive", "joinDate": "2025-09-12", "attendance": 70, "lastReport": "2026-04-10", "guardianEmail": "llewis@example.com" }
+]

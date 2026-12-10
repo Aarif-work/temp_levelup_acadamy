@@ -1,0 +1,7 @@
+[
+  { "id": "sch-1", "campusId": "camp-1", "day": "Monday", "startTime": "16:00", "endTime": "17:30", "title": "Python & AI Explorers", "teacherId": "tch-1", "campId": "cmp-1", "mode": "published" },
+  { "id": "sch-2", "campusId": "camp-1", "day": "Tuesday", "startTime": "16:30", "endTime": "18:00", "title": "Northgate Yellow Belt Cohort", "teacherId": "tch-1", "beltClassId": "bc-1", "mode": "published" },
+  { "id": "sch-3", "campusId": "camp-1", "day": "Wednesday", "startTime": "17:00", "endTime": "18:30", "title": "Robotics Engineering Lab", "teacherId": "tch-2", "campId": "cmp-2", "mode": "draft" },
+  { "id": "sch-4", "campusId": "camp-2", "day": "Monday", "startTime": "16:30", "endTime": "18:00", "title": "Bellevue Green Belt Cohort", "teacherId": "tch-3", "beltClassId": "bc-3", "mode": "published" },
+  { "id": "sch-5", "campusId": "camp-3", "day": "Saturday", "startTime": "10:00", "endTime": "11:30", "title": "Redmond Foundation Cohort", "teacherId": "tch-5", "beltClassId": "bc-4", "mode": "published" }
+]

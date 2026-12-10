@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tch-1",
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@levelupacademy.edu",
+    "phone": "(206) 555-0111",
+    "campusId": "camp-1",
+    "campus_id": "camp-1",
+    "specialty": "Python & AI",
+    "status": "active",
+    "rating": 4.9,
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=SarahM"
+  },
+  {
+    "id": "tch-2",
+    "name": "David Park",
+    "email": "david.park@levelupacademy.edu",
+    "phone": "(206) 555-0112",
+    "campusId": "camp-1",
+    "campus_id": "camp-1",
+    "specialty": "Robotics & Hardware",
+    "status": "active",
+    "rating": 4.8,
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=DavidP"
+  },
+  {
+    "id": "tch-3",
+    "name": "Priya Nair",
+    "email": "priya.nair@levelupacademy.edu",
+    "phone": "(425) 555-0113",
+    "campusId": "camp-2",
+    "campus_id": "camp-2",
+    "specialty": "Game Design & Unity",
+    "status": "active",
+    "rating": 4.9,
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=PriyaN"
+  },
+  {
+    "id": "tch-4",
+    "name": "Lucas Morales",
+    "email": "lucas.morales@levelupacademy.edu",
+    "phone": "(425) 555-0114",
+    "campusId": "camp-2",
+    "campus_id": "camp-2",
+    "specialty": "Web Development",
+    "status": "active",
+    "rating": 4.7,
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=LucasM"
+  },
+  {
+    "id": "tch-5",
+    "name": "Hannah Abbott",
+    "email": "hannah.abbott@levelupacademy.edu",
+    "phone": "(425) 555-0115",
+    "campusId": "camp-3",
+    "campus_id": "camp-3",
+    "specialty": "Scratch & Digital Art",
+    "status": "active",
+    "rating": 4.8,
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=HannahA"
+  },
+  {
+    "id": "tch-6",
+    "name": "Owen Brooks",
+    "email": "owen.brooks@levelupacademy.edu",
+    "phone": "(425) 555-0116",
+    "campusId": "camp-3",
+    "campus_id": "camp-3",
+    "specialty": "Minecraft Modding & Java",
+    "status": "active",
+    "rating": 4.6,
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=OwenB"
+  }
+]

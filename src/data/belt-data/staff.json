@@ -1,0 +1,17 @@
+[
+  { "id": "st1", "name": "Sarah Jenkins", "role": "Campus Director", "type": "admin", "level": "campus_admin", "campusId": "c1", "email": "sarah@icodeschool.com", "status": "Active" },
+  { "id": "st2", "name": "Mike Thompson", "role": "System Admin", "type": "admin", "level": "super_admin", "campusId": "global", "email": "mike@icodeschool.com", "status": "Active" },
+  { "id": "st3", "name": "Emily Chen", "role": "Lead Instructor", "type": "teacher", "level": "teacher", "campusId": "c1", "email": "emily@icodeschool.com", "status": "Active" },
+  { "id": "st4", "name": "David Miller", "role": "Assistant Teacher", "type": "teacher", "level": "teacher", "campusId": "c1", "email": "david@icodeschool.com", "status": "Active" },
+  { "id": "st5", "name": "Amanda Garcia", "role": "Instructor", "type": "teacher", "level": "teacher", "campusId": "c2", "email": "amanda@icodeschool.com", "status": "Inactive" },
+  { "id": "st6", "name": "Robert Evans", "role": "Executive Director", "type": "admin", "level": "super_admin", "campusId": "global", "email": "robert.e@icodeschool.com", "status": "Active" },
+  { "id": "st7", "name": "Jessica Williams", "role": "Campus Director", "type": "admin", "level": "campus_admin", "campusId": "c2", "email": "jessica.w@icodeschool.com", "status": "Active" },
+  { "id": "st8", "name": "Brian Scott", "role": "Campus Admin", "type": "admin", "level": "campus_admin", "campusId": "c3", "email": "brian.s@icodeschool.com", "status": "Active" },
+  { "id": "st9", "name": "Megan Kelly", "role": "Senior Teacher", "type": "teacher", "level": "teacher", "campusId": "c3", "email": "megan.k@icodeschool.com", "status": "Active" },
+  { "id": "st10", "name": "Christopher Lee", "role": "IT Support", "type": "admin", "level": "super_admin", "campusId": "global", "email": "chris.lee@icodeschool.com", "status": "Active" },
+  { "id": "st11", "name": "Patricia Moore", "role": "Regional Manager", "type": "admin", "level": "super_admin", "campusId": "global", "email": "patricia.m@icodeschool.com", "status": "Active" },
+  { "id": "st12", "name": "Daniel White", "role": "Instructor", "type": "teacher", "level": "teacher", "campusId": "c4", "email": "daniel.w@icodeschool.com", "status": "Active" },
+  { "id": "st13", "name": "Ashley Harris", "role": "Campus Director", "type": "admin", "level": "campus_admin", "campusId": "c4", "email": "ashley.h@icodeschool.com", "status": "Active" },
+  { "id": "st14", "name": "Joshua Clark", "role": "Lead Instructor", "type": "teacher", "level": "teacher", "campusId": "c5", "email": "joshua.c@icodeschool.com", "status": "Active" },
+  { "id": "st15", "name": "Stephanie Lewis", "role": "Instructor", "type": "teacher", "level": "teacher", "campusId": "c1", "email": "stephanie.l@icodeschool.com", "status": "Active" }
+]

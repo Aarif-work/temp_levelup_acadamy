@@ -1,0 +1,9 @@
+[
+  { "id": "c1", "name": "Frisco Campus", "location": "Frisco, TX", "director": "Sarah Jenkins", "activeBelts": 4, "students": 142 },
+  { "id": "c2", "name": "Plano Campus", "location": "Plano, TX", "director": "Mike Thompson", "activeBelts": 3, "students": 98 },
+  { "id": "c3", "name": "Dallas Campus", "location": "Dallas, TX", "director": "Emily Chen", "activeBelts": 5, "students": 210 },
+  { "id": "c4", "name": "Austin Campus", "location": "Austin, TX", "director": "David Miller", "activeBelts": 2, "students": 65 },
+  { "id": "c5", "name": "Houston Campus", "location": "Houston, TX", "director": "Amanda Garcia", "activeBelts": 6, "students": 320 },
+  { "id": "c6", "name": "Denver Campus", "location": "Denver, CO", "director": "James Wilson", "activeBelts": 3, "students": 115 },
+  { "id": "c7", "name": "General", "location": "Headquarters", "director": "Super Admin", "activeBelts": 1, "students": 12 }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "174fc83e-8f25-11f1-953e-16e8d4b908cf", "name": "STEM Junior Belt", "color": "bg-rose-500" },
+  { "id": "3aac42a5-8f26-11f1-953e-16e8d4b908cf", "name": "Foundation Belt", "color": "bg-emerald-500" },
+  { "id": "621b371c-8f26-11f1-953e-16e8d4b908cf", "name": "Gray Belt", "color": "bg-gray-400" },
+  { "id": "96e32af8-8f26-11f1-953e-16e8d4b908cf", "name": "White Belt", "color": "bg-slate-200" },
+  { "id": "da724ab9-8f26-11f1-953e-16e8d4b908cf", "name": "Yellow Belt", "color": "bg-yellow-400" },
+  { "id": "2021ba35-8f27-11f1-953e-16e8d4b908cf", "name": "Orange Belt", "color": "bg-orange-500" },
+  { "id": "4070565d-8f27-11f1-953e-16e8d4b908cf", "name": "Red Belt", "color": "bg-red-600" },
+  { "id": "5ed327af-8f27-11f1-953e-16e8d4b908cf", "name": "Green Belt (Arduino)", "color": "bg-green-600" },
+  { "id": "8517908a-8f27-11f1-953e-16e8d4b908cf", "name": "Blue Belt", "color": "bg-blue-600" },
+  { "id": "a5c564e3-8f27-11f1-953e-16e8d4b908cf", "name": "Black Belt", "color": "bg-slate-900" }
+]

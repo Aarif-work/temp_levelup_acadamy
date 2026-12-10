@@ -1,0 +1,5 @@
+[
+  { "id": "part-1", "name": "Northshore Elementary STEM", "campusId": "camp-1", "contactName": "Principal Laura Vance", "contactEmail": "lvance@northshore.edu", "studentIds": ["stu-1", "stu-3"], "teacherId": "tch-1", "status": "active", "type": "After-School" },
+  { "id": "part-2", "name": "Bellevue Prep Coding Club", "campusId": "camp-2", "contactName": "Dr. Alan Grant", "contactEmail": "agrant@bellevueprep.edu", "studentIds": ["stu-5", "stu-7"], "teacherId": "tch-4", "status": "active", "type": "In-School" },
+  { "id": "part-3", "name": "Redmond Robotics Alliance", "campusId": "camp-3", "contactName": "Coach Samira Lee", "contactEmail": "slee@redmondalliance.org", "studentIds": ["stu-9", "stu-10"], "teacherId": "tch-6", "status": "active", "type": "Community" }
+]

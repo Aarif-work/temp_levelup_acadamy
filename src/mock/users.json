@@ -1,0 +1,49 @@
+[
+  {
+    "id": "user-1",
+    "email": "admin@levelupacademy.edu",
+    "password": "password123",
+    "name": "Jordan Vance",
+    "role": "super_admin",
+    "campusIds": ["all"],
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Jordan"
+  },
+  {
+    "id": "user-2",
+    "email": "director@levelupacademy.edu",
+    "password": "password123",
+    "name": "Elena Rostova",
+    "role": "director",
+    "campusIds": ["camp-1", "camp-2", "camp-3"],
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Elena"
+  },
+  {
+    "id": "user-3",
+    "email": "subdirector@levelupacademy.edu",
+    "password": "password123",
+    "name": "Marcus Chen",
+    "role": "sub_director",
+    "campusIds": ["camp-1"],
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus"
+  },
+  {
+    "id": "user-4",
+    "email": "teacher@levelupacademy.edu",
+    "password": "password123",
+    "name": "Sarah Mitchell",
+    "role": "teacher",
+    "campusIds": ["camp-1"],
+    "teacherId": "tch-1",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
+  },
+  {
+    "id": "user-5",
+    "email": "parent@levelupacademy.edu",
+    "password": "password123",
+    "name": "Michael Thompson",
+    "role": "parent",
+    "studentId": "stu-1",
+    "campusIds": ["camp-1"],
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Michael"
+  }
+]

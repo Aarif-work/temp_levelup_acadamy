@@ -1,0 +1,5 @@
+[
+  { "id": "notif-1", "title": "New Student Enrolled", "message": "Leo Thompson joined Northgate Yellow Belt Cohort.", "campusId": "camp-1", "read": false, "createdAt": "2026-12-10T09:15:00Z", "type": "info" },
+  { "id": "notif-2", "title": "Daily Report Published", "message": "Sarah Mitchell published Python & AI Day 1 Highlights.", "campusId": "camp-1", "read": false, "createdAt": "2026-12-10T10:30:00Z", "type": "success" },
+  { "id": "notif-3", "title": "Attendance Alert", "message": "Ava Rodriguez marked absent in Unity 3D Game Studio.", "campusId": "camp-2", "read": true, "createdAt": "2026-12-10T09:30:00Z", "type": "warning" }
+]

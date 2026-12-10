@@ -1,0 +1,41 @@
+[
+  {
+    "id": "camp-1",
+    "campus_id": "camp-1",
+    "name": "LevelUp Northgate",
+    "campus_name": "LevelUp Northgate",
+    "code": "LU-NG",
+    "address": "10450 5th Ave NE, Seattle, WA 98125",
+    "phone": "(206) 555-0142",
+    "email": "northgate@levelupacademy.edu",
+    "status": "active",
+    "director": "Marcus Chen",
+    "capacity": 120
+  },
+  {
+    "id": "camp-2",
+    "campus_id": "camp-2",
+    "name": "LevelUp Bellevue",
+    "campus_name": "LevelUp Bellevue",
+    "code": "LU-BV",
+    "address": "15600 NE 8th St, Bellevue, WA 98008",
+    "phone": "(425) 555-0198",
+    "email": "bellevue@levelupacademy.edu",
+    "status": "active",
+    "director": "Elena Rostova",
+    "capacity": 150
+  },
+  {
+    "id": "camp-3",
+    "campus_id": "camp-3",
+    "name": "LevelUp Redmond",
+    "campus_name": "LevelUp Redmond",
+    "code": "LU-RD",
+    "address": "16450 Redmond Way, Redmond, WA 98052",
+    "phone": "(425) 555-0164",
+    "email": "redmond@levelupacademy.edu",
+    "status": "active",
+    "director": "Elena Rostova",
+    "capacity": 100
+  }
+]

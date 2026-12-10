@@ -1,0 +1,6 @@
+[
+  { "id": "rep-1", "type": "daily_camp", "title": "Python & AI Day 1 Highlights", "campId": "cmp-1", "campusId": "camp-1", "teacherId": "tch-1", "date": "2026-12-10", "summary": "Students built their first chatbot using Python conditionals and loops.", "status": "published" },
+  { "id": "rep-2", "type": "weekly_camp", "title": "Week 1 Robotics Progress", "campId": "cmp-2", "campusId": "camp-1", "teacherId": "tch-2", "date": "2026-12-08", "summary": "Completed ultrasonic sensor calibration and obstacle avoidance.", "status": "published" },
+  { "id": "rep-3", "type": "belt", "title": "Yellow Belt Mid-Term Evaluation", "beltClassId": "bc-1", "campusId": "camp-1", "teacherId": "tch-1", "date": "2026-12-09", "summary": "All 3 students passed the logic and loop checkpoint.", "status": "published" },
+  { "id": "rep-4", "type": "partnership", "title": "Bellevue Prep Weekly Summary", "partnershipId": "part-2", "campusId": "camp-2", "teacherId": "tch-4", "date": "2026-12-09", "summary": "Built responsive portfolio landing pages with HTML & CSS.", "status": "draft" }
+]

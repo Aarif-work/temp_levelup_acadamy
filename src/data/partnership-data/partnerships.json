@@ -1,0 +1,12 @@
+[
+  { "id": "174fc83e-8f25-11f1-953e-16e8d4b908cf", "name": "STEM Junior Partnership", "color": "bg-rose-500" },
+  { "id": "3aac42a5-8f26-11f1-953e-16e8d4b908cf", "name": "Foundation Partnership", "color": "bg-emerald-500" },
+  { "id": "621b371c-8f26-11f1-953e-16e8d4b908cf", "name": "Gray Partnership", "color": "bg-gray-400" },
+  { "id": "96e32af8-8f26-11f1-953e-16e8d4b908cf", "name": "White Partnership", "color": "bg-slate-200" },
+  { "id": "da724ab9-8f26-11f1-953e-16e8d4b908cf", "name": "Yellow Partnership", "color": "bg-yellow-400" },
+  { "id": "2021ba35-8f27-11f1-953e-16e8d4b908cf", "name": "Orange Partnership", "color": "bg-orange-500" },
+  { "id": "4070565d-8f27-11f1-953e-16e8d4b908cf", "name": "Red Partnership", "color": "bg-red-600" },
+  { "id": "5ed327af-8f27-11f1-953e-16e8d4b908cf", "name": "Green Partnership (Arduino)", "color": "bg-green-600" },
+  { "id": "8517908a-8f27-11f1-953e-16e8d4b908cf", "name": "Blue Partnership", "color": "bg-blue-600" },
+  { "id": "a5c564e3-8f27-11f1-953e-16e8d4b908cf", "name": "Black Partnership", "color": "bg-slate-900" }
+]

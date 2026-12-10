@@ -1,0 +1,6 @@
+[
+  { "id": "belt-1", "name": "White Belt", "color": "#E5E7EB", "level": 1, "description": "Foundations of logic, Scratch, and computational thinking." },
+  { "id": "belt-2", "name": "Yellow Belt", "color": "#FACC15", "level": 2, "description": "Introductory Python, variables, loops, and 2D game mechanics." },
+  { "id": "belt-3", "name": "Orange Belt", "color": "#FB923C", "level": 3, "description": "Object-oriented programming, web basics, and robotics sensors." },
+  { "id": "belt-4", "name": "Green Belt", "color": "#22C55E", "level": 4, "description": "Advanced algorithms, Unity C#, and full-stack web projects." }
+]

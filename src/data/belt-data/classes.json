@@ -1,0 +1,12 @@
+[
+  { "id": "32ba17e8-c8c8-4974-acf3-00005a7d3d69", "beltId": "b2858833-ccd2-4fd3-acb7-36da688f3dba", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Monday Junior Tech", "teacher": "Sarah Jenkins", "students": 12, "schedule": "Mon 4:00 PM" },
+  { "id": "c2", "beltId": "b2858833-ccd2-4fd3-acb7-36da688f3dba", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Class B", "teacher": "Mark Thompson", "students": 8, "schedule": "Wed 3:30 PM" },
+  { "id": "c3", "beltId": "ec6b943f-ec9e-4d86-89d6-6d52caa13ffc", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Class A", "teacher": "Alex Rivera", "students": 15, "schedule": "Sat 10:00 AM" },
+  { "id": "c4", "beltId": "f0e6dd48-968b-4975-8628-47460fae8e7a", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Class C", "teacher": "Emily Chen", "students": 10, "schedule": "Tue 5:00 PM" },
+  { "id": "c5", "beltId": "454c0b4b-f24b-441b-a421-53a5c549f496", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Junior Makers", "teacher": "John Doe", "students": 5, "schedule": "Fri 4:00 PM" },
+  { "id": "c6", "beltId": "1610b798-cdd7-4728-8e69-ac4bbf6bae10", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "White Belt Basics", "teacher": "Jane Smith", "students": 20, "schedule": "Thu 6:00 PM" },
+  { "id": "c7", "beltId": "b2858833-ccd2-4fd3-acb7-36da688f3dba", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Class D", "teacher": "David Lee", "students": 14, "schedule": "Mon 5:30 PM" },
+  { "id": "c8", "beltId": "ec6b943f-ec9e-4d86-89d6-6d52caa13ffc", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Class B", "teacher": "Maria Garcia", "students": 11, "schedule": "Tue 4:30 PM" },
+  { "id": "c9", "beltId": "f0e6dd48-968b-4975-8628-47460fae8e7a", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Class D", "teacher": "Kevin Wong", "students": 9, "schedule": "Wed 5:00 PM" },
+  { "id": "c10", "beltId": "454c0b4b-f24b-441b-a421-53a5c549f496", "campusId": "9d52c632-c4f7-4205-9d3f-e02c0a70d810", "name": "Junior Creators", "teacher": "Rachel Adams", "students": 7, "schedule": "Fri 5:30 PM" }
+]

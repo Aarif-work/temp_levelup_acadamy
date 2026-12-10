@@ -1,0 +1,6 @@
+[
+  { "id": "bc-1", "name": "Northgate Yellow Belt Cohort", "beltId": "belt-2", "campusId": "camp-1", "teacherId": "tch-1", "studentIds": ["stu-1", "stu-3", "stu-4"], "schedule": "Tue/Thu 4:30 PM", "status": "active" },
+  { "id": "bc-2", "name": "Northgate Orange Belt Cohort", "beltId": "belt-3", "campusId": "camp-1", "teacherId": "tch-2", "studentIds": ["stu-2"], "schedule": "Wed/Fri 5:00 PM", "status": "active" },
+  { "id": "bc-3", "name": "Bellevue Green Belt Cohort", "beltId": "belt-4", "campusId": "camp-2", "teacherId": "tch-3", "studentIds": ["stu-5", "stu-6", "stu-7", "stu-8"], "schedule": "Mon/Wed 4:30 PM", "status": "active" },
+  { "id": "bc-4", "name": "Redmond Foundation Cohort", "beltId": "belt-1", "campusId": "camp-3", "teacherId": "tch-5", "studentIds": ["stu-9", "stu-10", "stu-11", "stu-12"], "schedule": "Sat 10:00 AM", "status": "active" }
+]

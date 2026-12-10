@@ -1,0 +1,8 @@
+[
+  { "id": "att-1", "studentId": "stu-1", "campId": "cmp-1", "campusId": "camp-1", "date": "2026-12-10", "status": "present", "checkInTime": "09:02 AM" },
+  { "id": "att-2", "studentId": "stu-2", "campId": "cmp-1", "campusId": "camp-1", "date": "2026-12-10", "status": "present", "checkInTime": "08:58 AM" },
+  { "id": "att-3", "studentId": "stu-4", "campId": "cmp-1", "campusId": "camp-1", "date": "2026-12-10", "status": "late", "checkInTime": "09:18 AM" },
+  { "id": "att-4", "studentId": "stu-5", "campId": "cmp-3", "campusId": "camp-2", "date": "2026-12-10", "status": "present", "checkInTime": "09:00 AM" },
+  { "id": "att-5", "studentId": "stu-6", "campId": "cmp-3", "campusId": "camp-2", "date": "2026-12-10", "status": "absent", "checkInTime": null },
+  { "id": "att-6", "studentId": "stu-9", "campId": "cmp-5", "campusId": "camp-3", "date": "2026-12-10", "status": "present", "checkInTime": "08:55 AM" }
+]

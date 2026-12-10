@@ -1,0 +1,8 @@
+[
+  { "id": "cmp-1", "camp_id": "cmp-1", "name": "Python & AI Explorers", "campusId": "camp-1", "campus_id": "camp-1", "teacherIds": ["tch-1"], "studentIds": ["stu-1", "stu-2", "stu-4"], "startDate": "2026-06-15", "endDate": "2026-06-19", "status": "active", "capacity": 16, "category": "Coding" },
+  { "id": "cmp-2", "camp_id": "cmp-2", "name": "Robotics Engineering Lab", "campusId": "camp-1", "campus_id": "camp-1", "teacherIds": ["tch-2"], "studentIds": ["stu-2", "stu-3"], "startDate": "2026-06-22", "endDate": "2026-06-26", "status": "active", "capacity": 14, "category": "Robotics" },
+  { "id": "cmp-3", "camp_id": "cmp-3", "name": "Unity 3D Game Studio", "campusId": "camp-2", "campus_id": "camp-2", "teacherIds": ["tch-3"], "studentIds": ["stu-5", "stu-6"], "startDate": "2026-06-15", "endDate": "2026-06-19", "status": "active", "capacity": 18, "category": "Game Dev" },
+  { "id": "cmp-4", "camp_id": "cmp-4", "name": "Full-Stack Web Builders", "campusId": "camp-2", "campus_id": "camp-2", "teacherIds": ["tch-4"], "studentIds": ["stu-7", "stu-8"], "startDate": "2026-06-22", "endDate": "2026-06-26", "status": "upcoming", "capacity": 15, "category": "Web" },
+  { "id": "cmp-5", "camp_id": "cmp-5", "name": "Digital Art & Animation", "campusId": "camp-3", "campus_id": "camp-3", "teacherIds": ["tch-5"], "studentIds": ["stu-9", "stu-10"], "startDate": "2026-06-15", "endDate": "2026-06-19", "status": "active", "capacity": 12, "category": "Design" },
+  { "id": "cmp-6", "camp_id": "cmp-6", "name": "Minecraft Modding Academy", "campusId": "camp-3", "campus_id": "camp-3", "teacherIds": ["tch-6"], "studentIds": ["stu-10", "stu-11", "stu-12"], "startDate": "2026-06-22", "endDate": "2026-06-26", "status": "active", "capacity": 16, "category": "Game Dev" }
+]
