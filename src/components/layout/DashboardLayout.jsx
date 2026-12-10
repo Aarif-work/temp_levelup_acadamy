@@ -178,7 +178,7 @@ export default function DashboardLayout() {
   const activeCampusId = sessionStorage.getItem("activeCampusId");
   const activeCampusName = sessionStorage.getItem("activeCampusName");
 
-  if (activeCampusId && (!slugPathMatch || !isUuid(slugPathMatch[2]))) {
+  if (activeCampusId && !path.startsWith(`/${activeCampusName ? slugify(activeCampusName) : 'campus'}/${activeCampusId}`) && !path.startsWith('/campuses/') && (!slugPathMatch || (!isUuid(slugPathMatch[2]) && !/^camp-\d+$/i.test(slugPathMatch[2])))) {
     const slug = activeCampusName ? slugify(activeCampusName) : "campus";
     if (path !== '/campus' && path !== '/campus/' && path !== '/super-admin' && !path.startsWith('/teacher/') && !path.startsWith('/parent/') && !path.startsWith('/activities/view') && !path.startsWith('/attendance') && !path.startsWith('/feedback/submit')) {
       return <Navigate to={`/${slug}/${activeCampusId}${path}${location.search}`} replace />;

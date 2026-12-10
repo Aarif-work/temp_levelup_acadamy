@@ -34,8 +34,13 @@ function CampusLeadSubViewRedirect({ view }) {
 
 function WildcardRoute() {
   const { isAuthenticated } = useAuthStore();
+  const { pathname, search } = useLocation();
   if (!isAuthenticated) {
     return <Navigate to="/login" replace />;
+  }
+  const dupMatch = pathname.match(/^\/([^/]+\/[^/]+)\/\1(\/.*)?$/);
+  if (dupMatch) {
+    return <Navigate to={`/${dupMatch[1]}${dupMatch[2] || ''}${search}`} replace />;
   }
   return <NotFound />;
 }

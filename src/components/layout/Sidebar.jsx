@@ -126,7 +126,7 @@ export default function Sidebar({
   const queryClassId = searchParams.get("campId") || searchParams.get("camp_id");
 
   const slugPathMatch = location.pathname.match(/^\/([^/]+)\/([^/]+)(?:\/|$)/);
-  const isUuid = (str) => /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/.test(str);
+  const isUuid = (str) => /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/.test(str) || /^camp-\d+$/i.test(str);
 
   let campusId = queryCampusId;
   let campId = queryClassId;
